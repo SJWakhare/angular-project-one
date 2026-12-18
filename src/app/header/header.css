@@ -1,0 +1,14 @@
+header {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.name-tagline {
+    display: block;
+    padding: 5px
+}
+.logo {
+    border-radius: 60px;
+    width: 90px;
+    padding: 5px;
+}
